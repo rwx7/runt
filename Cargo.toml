@@ -1,0 +1,21 @@
+[package]
+name = "rwx7-runt"
+description = "Function based polyglot task runner. Supports bash, sh, zsh, node and python."
+license = "MIT"
+repository = "https://github.com/rwx7/runt"
+version = "0.0.0"
+edition = "2021"
+
+[[bin]]
+name = "runt"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+sha2 = "0.10"
+hex = "0.4"
+regex = "1"
+tempfile = "3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
