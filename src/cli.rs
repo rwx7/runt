@@ -384,7 +384,7 @@ mod tests {
 }
 
 pub fn print_runt_help() {
-    println!("runt v0.0 - script task runner");
+    println!("runt v{} - script task runner", env!("RUNT_VERSION"));
     println!();
     println!("Usage: runt [OPTIONS] [TASK[,TASK...]]");
     println!();

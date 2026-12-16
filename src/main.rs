@@ -14,7 +14,7 @@ fn main() -> Result<()> {
     let args = cli::parse_args()?;
 
     if args.show_version {
-        println!("runt v0.0");
+        println!("runt v{}", env!("RUNT_VERSION"));
         return Ok(());
     }
 

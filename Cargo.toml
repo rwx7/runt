@@ -3,7 +3,7 @@ name = "rwx7-runt"
 description = "Function based polyglot task runner. Supports bash, sh, zsh, node and python."
 license = "MIT"
 repository = "https://github.com/rwx7/runt"
-version = "0.0.0"
+version = "0.1.1"
 edition = "2021"
 
 [[bin]]
